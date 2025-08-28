@@ -1,7 +1,7 @@
 from PIL import Image
 import requests, io, os
 
-
+# sample figure
 SAMPLE_URL = "https://images.unsplash.com/photo-1558788353-f76d92427f16?w=640"
 
 
